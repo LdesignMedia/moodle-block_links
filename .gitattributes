@@ -19,3 +19,8 @@ pix/edit.gif -text
 pix/web.gif -text
 /settings.php -text
 /version.php -text
+
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/nbproject export-ignore

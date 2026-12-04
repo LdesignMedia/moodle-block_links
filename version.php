@@ -25,9 +25,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = 2026090200;
+$plugin->version = 2026120400;
 $plugin->requires = 2025040900;
+$plugin->supported = [500, 503];
 $plugin->component = 'block_links';
 
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = "M5.0 (2026090200)";  // User-friendly version number.
+$plugin->release = '5.3.0';

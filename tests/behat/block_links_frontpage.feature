@@ -5,7 +5,10 @@ Feature: The links block allows administrators to define web links for all site 
   I can add links block to the frontpage and view the contents
 
   Background:
-    Given the following "users" exist:
+    Given the following config values are set as admin:
+      | enablemyhome    | 1 |
+      | defaulthomepage | 0 |
+    And the following "users" exist:
       | username | firstname | lastname | email | idnumber |
       | teacher1 | Teacher | 1 | teacher1@example.com | T1 |
     And I log in as "admin"
@@ -22,12 +25,12 @@ Feature: The links block allows administrators to define web links for all site 
     And I add the "Links" block
     And I log out
 
-  Scenario: Try to view the logged in user block as a guest
+  Scenario: View the Links block on the front page as a guest
     Given I log in as "guest"
     When I am on site homepage
     Then "Learning Resources" "block" should exist
 
-  Scenario: View the logged in user block by a logged in user
+  Scenario: View the Links block on the front page as a logged-in user
     Given I log in as "teacher1"
     And I am on site homepage
     Then "Learning Resources" "block" should exist
