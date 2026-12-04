@@ -9,7 +9,7 @@ The block can be added to courses, the dashboard, and the front page.
 
 ## Requirements
 
-- Moodle 5.0 or later (`$plugin->requires = 2025040900`)
+- Moodle 5.0 through 5.3
 - PHP 8.3 or later
 
 ## Installation
@@ -45,6 +45,18 @@ See the Moodle documentation for details:
 
 Please report issues for this Moodle 5.x version to the maintained repository:
 <https://github.com/LdesignMedia/moodle-block_links>.
+
+## Moodle Marketplace releases
+
+1. Merge the version update into `master` and wait for Moodle Plugin CI to pass for that commit.
+2. Publish a GitHub Release from that commit with a tag matching `version.php`
+   (for example, `v5.3.0` for release `5.3.0`). The Marketplace workflow uses the GitHub
+   Release description as the release notes.
+3. Check the publication run under Actions and confirm the new version on the
+   [Links Marketplace listing](https://marketplace.moodle.com/plugins/block_links/versions).
+
+The workflow uses the `MOODLE_MARKETPLACE_TOKEN` Actions secret. To retry a failed submission,
+run **Release to Moodle Marketplace** manually with the existing release tag.
 
 ## Credits
 
